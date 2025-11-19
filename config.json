@@ -1,0 +1,16 @@
+{
+  "adb_relative_path": "adb/adb.exe",
+  "video_folder_phone": "/storage/emulated/0/DCIM/Camera/",
+  "shopee_package": "com.shopee.br",
+  "post_title": "Olha isso! #shopee #achadinhos",
+  "delay_load_app": 6.0,
+  "scheduled_times": ["10:00", "14:00", "18:00"],
+  "coordinates": {
+    "btn_add_video": {"x": 540, "y": 2200},
+    "btn_gallery": {"x": 150, "y": 2200},
+    "select_first_video": {"x": 150, "y": 400},
+    "btn_next": {"x": 950, "y": 2200},
+    "btn_publish": {"x": 950, "y": 2250},
+    "input_title": {"x": 300, "y": 1000}
+  }
+}
